@@ -131,6 +131,37 @@ export default function ProjectCard({ project }) {
                 ))}
               </div>
 
+              <div className="grid gap-4 sm:grid-cols-2">
+                {[
+                  {
+                    label: "Soft skills",
+                    skills: project.softSkills,
+                    alignment: "text-left",
+                    marker: "marker:text-cyan-400",
+                  },
+                  {
+                    label: "Hard skills",
+                    skills: project.hardSkills,
+                    alignment: "text-left",
+                    marker: "marker:text-violet-300",
+                  },
+                ].map((group) => (
+                  <section
+                    key={group.label}
+                    className={`rounded-lg border border-white/10 bg-white/[0.03] p-4 ${group.alignment}`}
+                  >
+                    <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-cyan-300">
+                      {group.label}
+                    </h3>
+                    <ul className={`list-disc space-y-2 pl-5 text-sm leading-relaxed text-white/75 ${group.marker}`}>
+                      {group.skills.map((skill) => (
+                        <li key={skill}>{skill}</li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+              </div>
+
               <section>
                 <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-white/50">
                   Tecnologias

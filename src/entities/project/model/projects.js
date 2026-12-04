@@ -1,77 +1,107 @@
 import koiAero from "../assets/koi-aero.png";
 import koiCenso from "../assets/koi-censo.jpg";
 import aerocode from "../assets/aerocode.png";
+import motoristasAgregados from "../assets/motoristas-agregados.png";
 
 export const projects = [
   {
     id: 1,
-    title: "Análise do Censo 2022 do IBGE",
+    title: "Análise do Censo 2022 em São José dos Campos",
     status: "Concluído",
     image: koiCenso,
 
     description:
-      "Transformar dados brutos em informações acessíveis e visuais.",
+      "Análise interativa dos dados dos Censos 2010 e 2022, com indicadores sobre população jovem, emprego, renda, escolaridade e distribuição etária em São José dos Campos e municípios próximos.",
 
     context:
-      "Projeto acadêmico desenvolvido a partir de dados públicos do Censo 2022 do IBGE.",
+      "Projeto desenvolvido para apoiar a Secretaria de Planejamento Urbano de São José dos Campos na transformação de tabelas do Censo do IBGE em informações visuais para análise municipal. O estudo dá destaque à população jovem, de 15 a 29 anos, e compara os dados de 2010 e 2022.",
 
     challenge:
-      "Transformar planilhas extensas em informações acessíveis, especialmente para pessoas sem experiência técnica em análise de dados.",
+      "Tratar e padronizar tabelas do IBGE de diferentes anos e temas para produzir indicadores comparáveis e apresentar os resultados de forma clara, permitindo observar a estrutura etária e aspectos de emprego, renda e escolaridade entre São José dos Campos, o estado e municípios da região.",
 
     action:
-      "Em equipe, organizei um fluxo de coleta, tratamento e visualização. Usei Pandas para preparar os dados e Plotly para criar gráficos interativos; também atuei como Product Owner na definição do escopo e na priorização das entregas.",
+      "Atuei como Product Owner, organizando o backlog, priorizando entregas e alinhando o escopo com a equipe. Também contribuí no produto: estruturei e tornei responsivo o site em Flask, integrei gráficos interativos do Plotly preparados no Google Colab e desenvolvi páginas e análises como a pirâmide etária e a proporção de jovens.",
 
     result:
-      "A aplicação reuniu os dados em visualizações interativas, facilitando a exploração e a identificação de padrões sem depender da leitura manual das planilhas.",
+      "O site apresenta visualizações interativas para seis temas: proporção de jovens, jovens empregados, nível de instrução, distribuição etária, formação superior em Ciência da Computação e distribuição salarial. Os gráficos permitem comparar dados de 2010 e 2022 e consultar análises documentadas em notebook e planilhas. O backlog do projeto registra 15 histórias de usuário concluídas em três sprints.",
+
+    softSkills: [
+      "Colaboração em equipe",
+      "Comunicação de dados",
+      "Priorização de tarefas",
+    ],
+
+    hardSkills: [
+      "Tratamento e padronização de dados censitários com Pandas e NumPy",
+      "Análise comparativa de indicadores demográficos e socioeconômicos",
+      "Gráficos interativos com Plotly e exportação para JSON",
+      "Páginas web com Flask, Jinja2, HTML e CSS",
+      "Desenvolvimento de interface responsiva",
+    ],
 
     tech: [
       "Python",
       "Pandas",
+      "NumPy",
       "Plotly",
       "Flask",
+      "Jinja2",
       "HTML",
       "CSS",
       "JavaScript",
-      "Git",
       "Google Colab",
+      "Git",
     ],
 
     contributionDesc: "Contribuições em destaque:",
 
     contribution: [
-      "Atuação como Product Owner, definindo escopo e priorizando entregas",
-      "Tratamento de valores nulos",
-      "Normalização de colunas",
-      "Exportação de gráficos em JSON",
-      "Geração de gráficos interativos com Plotly",
-      "Desenvolvimento do front-end com HTML, CSS e JavaScript",
-      "Estruturação de templates com Flask (Jinja2)",
+      "Atuei como Product Owner, refinando e priorizando o backlog, alinhando entregas com a equipe e organizando a documentação e as demonstrações das sprints.",
+      "Estruturei o layout responsivo do site e organizei os templates Flask para reutilizar a estrutura comum entre as páginas de análise.",
+      "Integrei ao site os gráficos interativos feitos no Google Colab com Plotly, carregando as visualizações exportadas em JSON.",
+      "Desenvolvi a visualização da pirâmide etária e sua análise comparativa entre 2010 e 2022.",
+      "Contribuí para as páginas e visualizações de proporção de jovens, distribuição etária, renda e formação em Ciência da Computação.",
+      "Organizei no repositório de documentação o notebook de análise e as planilhas utilizadas nos indicadores do Censo.",
     ],
 
-    github: "https://github.com/koitech-API",
-    demo: "https://www.youtube.com/watch?v=_kmMAI6yvoQ",
+    github: "https://github.com/koitech-API/ProjectAPI",
+    demo: "https://www.youtube.com/watch?v=WkD1yPfPB5A",
   },
 
   {
     id: 2,
-    title: "Plataforma de Gerenciamento de Normas Aeronáuticas",
+    title: "Plataforma de Conteúdo Técnico de Normas Aeronáuticas",
     status: "Concluído",
     image: koiAero,
 
     description:
-      "Centralizar o gerenciamento de normas técnicas com busca, classificação e rastreabilidade.",
+      "Plataforma para cadastrar, consultar e rastrear normas aeronáuticas, com versões em PDF, referências, tags e solicitações de conteúdo.",
 
     context:
-      "Projeto institucional criado para apoiar equipes de engenharia na consulta e no gerenciamento de normas técnicas aeronáuticas.",
+      "Projeto institucional desenvolvido para uma organização que utiliza normas técnicas em atividades de engenharia. A solução é dividida em três repositórios: documentação, servidor e aplicação web.",
 
     challenge:
-      "Centralizar o cadastro e a consulta de normas, preservando versões, relações entre documentos, classificação e rastreabilidade.",
+      "Tornar mais rápida a localização das normas e manter sua rastreabilidade, incluindo histórico de versões, arquivos PDF, relações entre normas, classificação por tags e acesso controlado por perfil.",
 
     action:
-      "Em equipe, desenvolvi a aplicação com front-end e back-end integrados por API REST. Contribuí na definição de requisitos e prioridades com o cliente e implementei interfaces em React, com preparação para consumo da API.",
+      "Atuei como Product Owner, definindo escopo e prioridades com o cliente e a equipe. Também contribuí no código: desenvolvi telas e fluxos de busca, consulta de normas e versões, cadastro, solicitações e administração de usuários; no servidor, implementei login com JWT, upload de PDFs de versões e endpoints de solicitação de normas.",
 
     result:
-      "A plataforma reúne cadastro, controle de versões, relações entre normas e pesquisa por tags, além de organizar usuários e responsabilidades em um fluxo centralizado.",
+      "A plataforma reúne cadastro e pesquisa de normas por código, título, área, órgão emissor e tags; permite consultar versões e normas referenciadas, manter documentos PDF e encaminhar solicitações de novas normas e notas para análise. O produto foi organizado em três sprints, com 19 histórias de usuário registradas como concluídas no backlog do projeto.",
+
+    softSkills: [
+      "Levantamento de requisitos com cliente",
+      "Priorização de entregas",
+      "Colaboração multidisciplinar",
+    ],
+
+    hardSkills: [
+      "Desenvolvimento de interfaces responsivas com React e TypeScript",
+      "APIs REST com Node.js, Fastify e Prisma ORM",
+      "Upload e gerenciamento de versões de documentos PDF",
+      "Autenticação JWT e controle de acesso por perfil",
+      "Integração de front-end e back-end em arquitetura multirrepositório",
+    ],
 
     tech: [
       "React",
@@ -81,8 +111,11 @@ export const projects = [
       "Node.js",
       "Fastify",
       "Prisma",
+      "PostgreSQL",
       "Zod",
       "Docker",
+      "React Router",
+      "JWT",
       "Git",
       "JavaScript",
       "HTML5",
@@ -92,14 +125,15 @@ export const projects = [
     contributionDesc: "Contribuições em destaque:",
 
     contribution: [
-      "Atuação como Product Owner, definindo escopo, priorizando entregas e alinhando requisitos com o cliente",
-      "Desenvolvimento das interfaces com React e JavaScript",
-      "Estruturação do front-end com separação por responsabilidades",
-      "Estilização com Tailwind CSS",
-      "Preparação do front-end para consumo de API REST",
+      "Atuei como Product Owner, organizando o backlog, priorizando histórias e alinhando requisitos com o cliente e a equipe.",
+      "Desenvolvi interfaces de pesquisa, cadastro e visualização de normas, com filtros por título, código, área e órgão emissor, além de navegação por versões e normas referenciadas.",
+      "Implementei fluxos de cadastro e consulta de versões, incluindo upload e exibição de arquivos PDF e tratamento do status de versões obsoletas.",
+      "Implementei no servidor o login com JWT e endpoints para criar e atualizar solicitações de normas.",
+      "Desenvolvi telas de solicitação, análise e aprovação ou rejeição de normas, além de fluxos de cadastro, edição e consulta de usuários.",
+      "Ajustei a aplicação e o servidor para aplicar as permissões de acesso por perfil nas páginas e operações de normas.",
     ],
 
-    github: "https://github.com/koitech-aero",
+    github: "https://github.com/KoiTech-Aero",
     demo: "https://www.youtube.com/watch?v=eS4vuLcupuk",
   },
 
@@ -109,19 +143,34 @@ export const projects = [
     status: "Concluído",
     image: aerocode,
 
-    description: "Aplicação web completa com relatório crítico.",
+    description:
+      "Sistema web full stack para gerenciar a produção de uma fabricante fictícia de aeronaves, do cadastro de aeronaves ao acompanhamento de etapas, peças, testes e relatórios.",
 
     context:
-      "Aplicação web full stack para gerenciar processos de uma fabricante fictícia de aeronaves.",
+      "Projeto acadêmico full stack que simula a operação de uma fabricante de aeronaves. Reúne dados de aeronaves, funcionários, etapas de produção, peças, testes e relatórios em uma aplicação com perfis de administrador, engenheiro e operador.",
 
     challenge:
-      "Integrar o gerenciamento de usuários, aeronaves, peças, etapas de produção e testes com autenticação e permissões adequadas.",
+      "Manter os registros relacionados e aplicar regras de negócio coerentes ao fluxo de produção, como transições válidas de status, responsáveis obrigatórios em etapas concluídas, integridade dos testes e acesso conforme a função de cada usuário.",
 
     action:
-      "Implementei persistência com MySQL e Prisma, organizei o back-end em responsabilidades e desenvolvi autenticação com JWT, criptografia com Bcrypt e controle de acesso por função (RBAC). Também conduzi testes de desempenho com diferentes níveis de concorrência.",
+      "Estruturei o back-end em rotas, controllers, services e repositories, com persistência em MySQL via Prisma. Implementei autenticação JWT, hash de senhas com Bcrypt e autorização por perfil (RBAC), além de interfaces React para os principais fluxos de cadastro, listagem e detalhes. Também medi o desempenho das consultas da API com Autocannon.",
 
     result:
-      "O sistema integra operações de produção e controle de acesso em uma aplicação documentada. A análise de desempenho registra latência e tempos de resposta em cenários com 1, 5 e 10 usuários simultâneos.",
+      "A aplicação centraliza o acompanhamento da produção, com regras para o avanço de etapas, peças e testes, geração de relatórios e controle de acesso por perfil. O projeto inclui documentação de instalação, estrutura, entidades e regras de negócio, além de um relatório de desempenho que mede latência, processamento e resposta em sete endpoints, com cenários de 1, 5 e 10 usuários simultâneos.",
+
+    softSkills: [
+      "Resolução de problemas",
+      "Análise crítica de desempenho",
+      "Documentação técnica",
+    ],
+
+    hardSkills: [
+      "APIs REST e arquitetura em camadas",
+      "Modelagem e persistência com MySQL e Prisma ORM",
+      "Autenticação JWT, hash com Bcrypt e autorização RBAC",
+      "Interfaces com React, TypeScript e Tailwind CSS",
+      "Testes de desempenho com Autocannon",
+    ],
 
     tech: [
       "Node.js",
@@ -132,6 +181,8 @@ export const projects = [
       "Vite",
       "React",
       "JavaScript",
+      "React Router",
+      "Axios",
       "Tailwind CSS",
       "Bcrypt",
       "Autocannon",
@@ -141,17 +192,81 @@ export const projects = [
     contributionDesc: "Contribuições em destaque:",
 
     contribution: [
-      "Integração com o MySQL utilizando o Prisma ORM",
-      "Arquitetura dividida em responsabilidades",
-      "Criptografia de senhas utilizando o Bcrypt",
-      "Utilização de JWT para autenticação de usuário no login",
-      "Rotas protegidas e com verificação de permissões (RBAC)",
-      "Análise de latência, tempo de processamento e tempo de resposta",
-      "Testes críticos de requisições simultâneas (1, 5 e 10 usuários)",
-      "Relatório com análise dos resultados obtidos nos testes de desempenho",
+      "Estruturei o back-end em rotas, controllers, services e repositories e implementei persistência MySQL com Prisma.",
+      "Implementei endpoints e regras de negócio para aeronaves, funcionários, usuários, etapas, peças, testes e relatórios.",
+      "Desenvolvi login com JWT, hash de senhas com Bcrypt e proteção de rotas por perfil de acesso (RBAC).",
+      "Implementei interfaces e fluxos de cadastro, listagem, edição e detalhes para aeronaves, usuários, etapas, peças, testes e relatórios.",
+      "Modelei e apliquei regras de transição dos status de produção, validação de vínculos e proteção da integridade de etapas e testes.",
+      "Realizei testes de carga com Autocannon em sete endpoints, simulando 1, 5 e 10 usuários simultâneos, e documentei os resultados de latência, processamento e resposta.",
     ],
 
-    github: "https://github.com/hiGuigo/AV3-TPI",
+    github: "https://github.com/hiGuigo/aerocode",
     demo: "#",
+  },
+
+  {
+    id: 4,
+    title: "Plataforma de Controle de Motoristas Agregados",
+    status: "Concluído",
+    image: motoristasAgregados,
+
+    description:
+      "Plataforma para acompanhar viagens, utilização e rentabilidade de motoristas agregados, apoiando decisões operacionais de uma transportadora.",
+
+    context:
+      "Projeto em equipe desenvolvido para a Newelog. A plataforma consolida dados operacionais para dar visibilidade à atividade, disponibilidade e retorno financeiro dos motoristas agregados.",
+
+    challenge:
+      "Integrar dados de viagens e manifestos a indicadores claros de utilização e rentabilidade, com fluxos adequados para gestores e operadores.",
+
+    action:
+      "Contribuí no back-end e no front-end: implementei importação de manifestos no microserviço operacional, recursos de análise de utilização e rentabilidade, e telas e filtros para acompanhar e comparar o desempenho dos motoristas.",
+
+    result:
+      "A plataforma oferece importação de manifestos, acompanhamento de viagens e indicadores como utilização, frequência e rentabilidade, além de recursos para comparar e filtrar o desempenho dos motoristas.",
+
+    softSkills: [
+      "Colaboração em equipe multidisciplinar",
+      "Análise e resolução de problemas",
+      "Atenção a feedbacks de code review",
+    ],
+
+    hardSkills: [
+      "Desenvolvimento full stack com Java e React",
+      "APIs REST com Spring Boot",
+      "Consultas e indicadores com PostgreSQL e Spring Data JPA",
+      "Testes automatizados de serviços e endpoints",
+    ],
+
+    tech: [
+      "Java 21",
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Data JPA",
+      "PostgreSQL",
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Flyway",
+      "Docker Compose",
+      "Gradle",
+      "JUnit",
+      "Git",
+    ],
+
+    contributionDesc: "Minhas contribuições:",
+
+    contribution: [
+      "Implementei a importação de manifestos no microserviço operacional, incluindo integração com o serviço de relatórios, mapeamento dos dados e testes do serviço.",
+      "Criei a visualização gráfica da porcentagem de utilização dos motoristas, com consulta dos dados e filtros por período.",
+      "Corrigi cálculos e regras de utilização e frequência dos motoristas, alinhando os dados exibidos entre front-end e back-end.",
+      "Implementei endpoints e consultas de rentabilidade média por motorista e desenvolvi a tela de comparação de desempenho.",
+      "Ajustei métricas exibidas na listagem de viagens, incluindo quilometragem e remoção de campos de estimativa.",
+      "Implementei endpoint, filtros e modal de filtros para o ranking de motoristas, com testes e ajustes a partir de code review.",
+    ],
+
+    github: "https://github.com/OmniDevsOficial/API-Logistica",
+    demo: "https://www.youtube.com/watch?v=ub_1o-uZBoA",
   },
 ];
