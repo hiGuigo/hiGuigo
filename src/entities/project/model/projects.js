@@ -20,23 +20,23 @@ export const projects = [
       "Tratar e padronizar tabelas do IBGE de diferentes anos e temas para produzir indicadores comparáveis e apresentar os resultados de forma clara, permitindo observar a estrutura etária e aspectos de emprego, renda e escolaridade entre São José dos Campos, o estado e municípios da região.",
 
     action:
-      "Atuei como Product Owner, organizando o backlog, priorizando entregas e alinhando o escopo com a equipe. Também contribuí no produto: estruturei e tornei responsivo o site em Flask, integrei gráficos interativos do Plotly preparados no Google Colab e desenvolvi páginas e análises como a pirâmide etária e a proporção de jovens.",
+      "Atuei como Product Owner, refinando e priorizando o backlog, alinhando o escopo e as entregas com a equipe e organizando a documentação e as demonstrações das sprints. Também contribuí no desenvolvimento: estruturei e tornei responsivo o site em Flask, integrei gráficos interativos do Plotly preparados no Google Colab e desenvolvi páginas e análises como a pirâmide etária e a proporção de jovens.",
 
     result:
       "O site apresenta visualizações interativas para seis temas: proporção de jovens, jovens empregados, nível de instrução, distribuição etária, formação superior em Ciência da Computação e distribuição salarial. Os gráficos permitem comparar dados de 2010 e 2022 e consultar análises documentadas em notebook e planilhas. O backlog do projeto registra 15 histórias de usuário concluídas em três sprints.",
 
     softSkills: [
-      "Colaboração em equipe",
-      "Comunicação de dados",
-      "Priorização de tarefas",
+      "Atuação como Product Owner, refinando e priorizando o backlog do projeto",
+      "Alinhamento de escopo e entregas com a equipe e organização das demonstrações das sprints",
+      "Organização da documentação do projeto e comunicação das análises por meio de visualizações",
     ],
 
     hardSkills: [
-      "Tratamento e padronização de dados censitários com Pandas e NumPy",
-      "Análise comparativa de indicadores demográficos e socioeconômicos",
-      "Gráficos interativos com Plotly e exportação para JSON",
-      "Páginas web com Flask, Jinja2, HTML e CSS",
-      "Desenvolvimento de interface responsiva",
+      "Tratamento e padronização de tabelas censitárias com Pandas e NumPy",
+      "Análise comparativa de indicadores demográficos e socioeconômicos entre 2010 e 2022",
+      "Criação de visualizações interativas com Plotly e integração de gráficos exportados em JSON",
+      "Desenvolvimento de páginas web com Flask, Jinja2, HTML e CSS",
+      "Estruturação de layout responsivo e templates reutilizáveis",
     ],
 
     tech: [
@@ -56,7 +56,7 @@ export const projects = [
     contributionDesc: "Contribuições em destaque:",
 
     contribution: [
-      "Atuei como Product Owner, refinando e priorizando o backlog, alinhando entregas com a equipe e organizando a documentação e as demonstrações das sprints.",
+      "Como Product Owner, refinei e priorizei o backlog, alinhei as entregas com a equipe e organizei a documentação e as demonstrações das sprints.",
       "Estruturei o layout responsivo do site e organizei os templates Flask para reutilizar a estrutura comum entre as páginas de análise.",
       "Integrei ao site os gráficos interativos feitos no Google Colab com Plotly, carregando as visualizações exportadas em JSON.",
       "Desenvolvi a visualização da pirâmide etária e sua análise comparativa entre 2010 e 2022.",
@@ -84,23 +84,23 @@ export const projects = [
       "Tornar mais rápida a localização das normas e manter sua rastreabilidade, incluindo histórico de versões, arquivos PDF, relações entre normas, classificação por tags e acesso controlado por perfil.",
 
     action:
-      "Atuei como Product Owner, definindo escopo e prioridades com o cliente e a equipe. Também contribuí no código: desenvolvi telas e fluxos de busca, consulta de normas e versões, cadastro, solicitações e administração de usuários; no servidor, implementei login com JWT, upload de PDFs de versões e endpoints de solicitação de normas.",
+      "Atuei como Product Owner, alinhando requisitos e definindo o escopo e as prioridades com o cliente e a equipe, além de organizar o backlog do projeto. Também contribuí no código: desenvolvi telas e fluxos de busca, consulta de normas e versões, cadastro, solicitações e administração de usuários; no servidor, implementei login com JWT, upload de PDFs de versões e endpoints de solicitação de normas.",
 
     result:
       "A plataforma reúne cadastro e pesquisa de normas por código, título, área, órgão emissor e tags; permite consultar versões e normas referenciadas, manter documentos PDF e encaminhar solicitações de novas normas e notas para análise. O produto foi organizado em três sprints, com 19 histórias de usuário registradas como concluídas no backlog do projeto.",
 
     softSkills: [
-      "Levantamento de requisitos com cliente",
-      "Priorização de entregas",
-      "Colaboração multidisciplinar",
+      "Atuação como Product Owner, alinhando requisitos e escopo com o cliente e a equipe",
+      "Organização e priorização do backlog e acompanhamento das histórias e entregas",
+      "Colaboração com a equipe no desenvolvimento da solução distribuída em diferentes repositórios",
     ],
 
     hardSkills: [
-      "Desenvolvimento de interfaces responsivas com React e TypeScript",
-      "APIs REST com Node.js, Fastify e Prisma ORM",
-      "Upload e gerenciamento de versões de documentos PDF",
-      "Autenticação JWT e controle de acesso por perfil",
-      "Integração de front-end e back-end em arquitetura multirrepositório",
+      "Desenvolvimento de interfaces responsivas para pesquisa, cadastro e consulta de normas com React e TypeScript",
+      "Implementação de endpoints REST para solicitações de normas com Node.js e Fastify",
+      "Implementação de fluxos de cadastro e consulta de versões, incluindo upload e exibição de PDFs",
+      "Implementação de autenticação JWT e permissões de acesso por perfil",
+      "Integração entre aplicação web e servidor organizados em repositórios separados",
     ],
 
     tech: [
@@ -125,7 +125,7 @@ export const projects = [
     contributionDesc: "Contribuições em destaque:",
 
     contribution: [
-      "Atuei como Product Owner, organizando o backlog, priorizando histórias e alinhando requisitos com o cliente e a equipe.",
+      "Como Product Owner, alinhei requisitos com o cliente e a equipe, organizei e priorizei o backlog e acompanhei as histórias ao longo das entregas.",
       "Desenvolvi interfaces de pesquisa, cadastro e visualização de normas, com filtros por título, código, área e órgão emissor, além de navegação por versões e normas referenciadas.",
       "Implementei fluxos de cadastro e consulta de versões, incluindo upload e exibição de arquivos PDF e tratamento do status de versões obsoletas.",
       "Implementei no servidor o login com JWT e endpoints para criar e atualizar solicitações de normas.",
@@ -159,17 +159,17 @@ export const projects = [
       "A aplicação centraliza o acompanhamento da produção, com regras para o avanço de etapas, peças e testes, geração de relatórios e controle de acesso por perfil. O projeto inclui documentação de instalação, estrutura, entidades e regras de negócio, além de um relatório de desempenho que mede latência, processamento e resposta em sete endpoints, com cenários de 1, 5 e 10 usuários simultâneos.",
 
     softSkills: [
-      "Resolução de problemas",
-      "Análise crítica de desempenho",
-      "Documentação técnica",
+      "Levantamento de requisitos e organização das tarefas necessárias ao projeto",
+      "Análise crítica do desempenho da aplicação com base em testes de carga",
+      "Elaboração de documentação técnica sobre regras de negócio, uso da aplicação e análise de desempenho",
     ],
 
     hardSkills: [
-      "APIs REST e arquitetura em camadas",
-      "Modelagem e persistência com MySQL e Prisma ORM",
-      "Autenticação JWT, hash com Bcrypt e autorização RBAC",
-      "Interfaces com React, TypeScript e Tailwind CSS",
-      "Testes de desempenho com Autocannon",
+      "Estruturação de APIs REST em camadas com rotas, controllers, services e repositories",
+      "Persistência de dados em MySQL com Prisma ORM",
+      "Implementação de autenticação JWT, hash de senhas com Bcrypt e autorização por perfil (RBAC)",
+      "Desenvolvimento de interfaces com React, TypeScript e Tailwind CSS",
+      "Execução de testes de carga em endpoints com Autocannon",
     ],
 
     tech: [
@@ -226,16 +226,16 @@ export const projects = [
       "A plataforma oferece importação de manifestos, acompanhamento de viagens e indicadores como utilização, frequência e rentabilidade, além de recursos para comparar e filtrar o desempenho dos motoristas.",
 
     softSkills: [
-      "Colaboração em equipe multidisciplinar",
-      "Análise e resolução de problemas",
-      "Atenção a feedbacks de code review",
+      "Colaboração com a equipe em sprints, seguindo práticas ágeis e cerimônias do Scrum",
+      "Organização e acompanhamento de tarefas no Jira, atendendo aos requisitos e prazos acordados",
+      "Abertura a feedbacks e participação em code reviews para aprimorar a qualidade das entregas",
     ],
 
     hardSkills: [
-      "Desenvolvimento full stack com Java e React",
-      "APIs REST com Spring Boot",
-      "Consultas e indicadores com PostgreSQL e Spring Data JPA",
-      "Testes automatizados de serviços e endpoints",
+      "Implementação de endpoints HTTP seguindo princípios REST com Java e Spring Boot",
+      "Desenvolvimento de interfaces web com React, TypeScript e Tailwind CSS",
+      "Criação de consultas e manipulação de dados relacionais com PostgreSQL e Spring Data JPA",
+      "Criação de testes automatizados para validar endpoints e comportamentos implementados",
     ],
 
     tech: [
