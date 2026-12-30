@@ -4,6 +4,7 @@ import { FaGithub, FaYoutube, FaTimes } from "react-icons/fa";
 
 export default function ProjectCard({ project }) {
   const [open, setOpen] = useState(false);
+  const isProduction = Boolean(project.site);
 
   useEffect(() => {
     if (!open) return undefined;
@@ -15,6 +16,34 @@ export default function ProjectCard({ project }) {
     document.addEventListener("keydown", handleKeyDown);
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [open]);
+
+  if (isProduction) {
+    return (
+      <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400 hover:shadow-[0_0_20px_rgba(34,211,238,0.2)]">
+        <div className="aspect-video overflow-hidden bg-white/10">
+          <img
+            src={project.image}
+            alt={`Imagem do projeto ${project.title}`}
+            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+        </div>
+        <div className="flex flex-1 flex-col gap-3 p-4">
+          <h3 className="text-lg font-semibold text-white">{project.title}</h3>
+          <p className="text-sm leading-relaxed text-white/60">
+            {project.description}
+          </p>
+          <a
+            href={project.site}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-auto inline-flex h-9 w-fit cursor-pointer self-start items-center rounded-full border border-white/10 bg-white/5 px-2.5 text-sm text-white/70 transition-all duration-300 hover:scale-110 hover:border-cyan-400 hover:text-cyan-300 hover:shadow-[0_0_10px_rgba(34,211,238,0.4)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300"
+          >
+            Visitar site →
+          </a>
+        </div>
+      </article>
+    );
+  }
 
   return (
     <>
@@ -63,7 +92,7 @@ export default function ProjectCard({ project }) {
               aria-label={`Ver detalhes de ${project.title}`}
               className="inline-flex h-9 cursor-pointer items-center rounded-full border border-white/10 bg-white/5 px-3 text-sm text-white/70 transition-all duration-300 hover:scale-110 hover:border-cyan-400 hover:text-cyan-300 hover:shadow-[0_0_10px_rgba(34,211,238,0.4)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300"
             >
-              detalhes →
+              Detalhes →
             </button>
           </div>
         </div>
